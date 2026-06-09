@@ -22,10 +22,13 @@ Wall Kick · Dive · Ground Pound · Kick · Climb · Ledge Grab
 ## Requirements
 
 - [PopTracker](https://github.com/black-sliver/PopTracker) (free; Windows / macOS / Linux).
-- A **Super Mario 64 Archipelago** game generated with the **Move Randomizer**
-  option enabled — that's what makes the moves come through as items. (Without
-  move randomization you simply start with every move, so there's nothing to
-  track.)
+- A **Super Mario 64 Archipelago** slot with **move randomization enabled** —
+  that's what sends the moves to you as items. When generating your YAML on the
+  [SM64 player options page](https://archipelago.gg/games/Super%20Mario%2064/player-options),
+  set **Enable Move Randomizer** to **Yes**. (Without it you start with every
+  move, so there's nothing to track.)
+  - The **Randomized Moves** option controls which moves get shuffled into the
+    item pool; the tracker shows all 11 and lights up whichever ones you receive.
 
 ## Installation
 
