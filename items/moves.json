@@ -1,0 +1,90 @@
+[
+    {
+        "name": "Double Jump",
+        "type": "toggle",
+        "codes": "double_jump",
+        "img": "images/items/double_jump.png",
+        "disabled_img": "images/items/double_jump_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Triple Jump",
+        "type": "toggle",
+        "codes": "triple_jump",
+        "img": "images/items/triple_jump.png",
+        "disabled_img": "images/items/triple_jump_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Long Jump",
+        "type": "toggle",
+        "codes": "long_jump",
+        "img": "images/items/long_jump.png",
+        "disabled_img": "images/items/long_jump_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Backflip",
+        "type": "toggle",
+        "codes": "backflip",
+        "img": "images/items/backflip.png",
+        "disabled_img": "images/items/backflip_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Side Flip",
+        "type": "toggle",
+        "codes": "side_flip",
+        "img": "images/items/side_flip.png",
+        "disabled_img": "images/items/side_flip_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Wall Kick",
+        "type": "toggle",
+        "codes": "wall_kick",
+        "img": "images/items/wall_kick.png",
+        "disabled_img": "images/items/wall_kick_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Dive",
+        "type": "toggle",
+        "codes": "dive",
+        "img": "images/items/dive.png",
+        "disabled_img": "images/items/dive_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Ground Pound",
+        "type": "toggle",
+        "codes": "ground_pound",
+        "img": "images/items/ground_pound.png",
+        "disabled_img": "images/items/ground_pound_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Kick",
+        "type": "toggle",
+        "codes": "kick",
+        "img": "images/items/kick.png",
+        "disabled_img": "images/items/kick_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Climb",
+        "type": "toggle",
+        "codes": "climb",
+        "img": "images/items/climb.png",
+        "disabled_img": "images/items/climb_off.png",
+        "disabled_img_mods": "none"
+    },
+    {
+        "name": "Ledge Grab",
+        "type": "toggle",
+        "codes": "ledge_grab",
+        "img": "images/items/ledge_grab.png",
+        "disabled_img": "images/items/ledge_grab_off.png",
+        "disabled_img_mods": "none"
+    }
+]

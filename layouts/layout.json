@@ -1,0 +1,39 @@
+{
+    "tracker_default": {
+        "type": "array",
+        "orientation": "vertical",
+        "background": "#1a1a1a",
+        "h_alignment": "center",
+        "v_alignment": "center",
+        "content": [
+            {
+                "type": "itemgrid",
+                "item_margin": "4,4",
+                "h_alignment": "center",
+                "v_alignment": "center",
+                "rows": [
+                    ["double_jump", "triple_jump", "long_jump", "backflip", "side_flip", "wall_kick", "dive", "ground_pound", "kick", "climb", "ledge_grab"]
+                ]
+            }
+        ]
+    },
+
+    "tracker_broadcast": {
+        "type": "array",
+        "orientation": "vertical",
+        "background": "#00ff00",
+        "h_alignment": "center",
+        "v_alignment": "center",
+        "content": [
+            {
+                "type": "itemgrid",
+                "item_margin": "3,3",
+                "h_alignment": "center",
+                "v_alignment": "center",
+                "rows": [
+                    ["double_jump", "triple_jump", "long_jump", "backflip", "side_flip", "wall_kick", "dive", "ground_pound", "kick", "climb", "ledge_grab"]
+                ]
+            }
+        ]
+    }
+}

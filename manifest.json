@@ -1,0 +1,14 @@
+{
+    "name": "SM64 Moves Tracker (Archipelago)",
+    "game_name": "Super Mario 64",
+    "package_uid": "sm64ap_moves_tracker",
+    "package_version": "1.0.0",
+    "platform": "n64",
+    "author": "soapergem",
+    "variants": {
+        "standard": {
+            "display_name": "Moves (Archipelago)",
+            "flags": ["ap"]
+        }
+    }
+}
